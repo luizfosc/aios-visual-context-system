@@ -9,7 +9,9 @@
 
 Sistema completo de statusline e integração de terminal para Claude Code com suporte a contexto AIOS rico e emoji temático.
 
-> **📸 Screenshots abaixo** - Veja o sistema em ação!
+![AIOS Visual Context System](docs/images/hero-banner.png)
+
+*Visual Context System em ação: Tab title com emoji (topo) e statusline completo (embaixo)*
 
 ## ✨ Features
 
